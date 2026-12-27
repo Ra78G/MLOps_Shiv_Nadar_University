@@ -1,2 +1,2 @@
-This is our team project featuring Git commands in MLOps course
+This is our team project featuring Git commands in MLOps course.
 
