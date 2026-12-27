@@ -1,2 +1,2 @@
-Welcome to MLOps course featuring Git
-Happy Learning
+Welcome to MLOps course featuring Git.
+Happy Learning.
